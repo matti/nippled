@@ -1,0 +1,13 @@
+[Unit]
+Description=nippled dynamic TrackPoint button zone daemon for Sensel haptic touchpads
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/nippled run
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

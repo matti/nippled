@@ -1,0 +1,11 @@
+[package]
+name = "nippled"
+version = "0.1.0"
+edition = "2024"
+description = "Dynamic TrackPoint button zone daemon for Sensel haptic touchpads on Linux"
+repository = "https://github.com/matti/nippled"
+license = "MIT"
+publish = false
+
+[dependencies]
+libc = "0.2"
